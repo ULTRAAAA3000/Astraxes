@@ -969,6 +969,12 @@ export default function App() {
         {account?.role === 'admin' && <AdminSection currentId={account.id} notify={notify} />}
       </main>
 
+      <footer className="px-4 pb-8 pt-4 text-center text-xs text-muted">
+        <a href="https://gladnod.cc" className="underline-offset-2 transition hover:text-fg hover:underline">
+          Cookie consent by Gladnod
+        </a>
+      </footer>
+
       {warnOpen && (
         <ModeWarning
           estimate={estimate}
